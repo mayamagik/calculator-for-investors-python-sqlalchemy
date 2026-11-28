@@ -1,0 +1,59 @@
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+VirtualEnvironment/
+
+# PyCharm and VS Code
+.idea/
+.vscode/
+*.iml
+
+# Databases
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# PDF documents
+*.pdf
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+
+# Environment variables
+.env
+.env.*
+
+# Hyperskill configuration
+course-info.yaml
+course-remote-info.yaml
+lesson-info.yaml
+task-info.yaml
+task-remote-info.yaml
+
+# Temporary files and logs
+*.log
+*.tmp
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
